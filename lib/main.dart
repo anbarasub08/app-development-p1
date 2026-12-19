@@ -7,21 +7,21 @@ void main() {
       home: Scaffold(
         appBar: AppBar(
           title: Text("Language"),
-          backgroundColor: Colors.blue,
+          backgroundColor: Colors.orange,
           centerTitle: true,
         ),
-      
-    
 
-        body: ListView(
-            
+        body: ScrollConfiguration(
+          behavior: const ScrollBehavior().copyWith(scrollbars: false),
+
+          child: ListView(
             children: [
               Container(
-                height: 90,
+                height: 60,
                 width: double.infinity,
                 margin: EdgeInsets.all(10),
                 decoration: BoxDecoration(
-                  color: Colors.blue,
+                  color: Color(0xFF4361EE),
                   borderRadius: BorderRadius.circular(10),
                   boxShadow: [
                     BoxShadow(
@@ -36,11 +36,11 @@ void main() {
               ),
 
               Container(
-                height: 90,
+                height: 60,
                 width: double.infinity,
                 margin: EdgeInsets.all(10),
                 decoration: BoxDecoration(
-                  color: const Color.fromARGB(255, 131, 218, 49),
+                  color: Color(0xFF008F95),
                   borderRadius: BorderRadius.circular(10),
                   boxShadow: [
                     BoxShadow(
@@ -55,11 +55,11 @@ void main() {
               ),
 
               Container(
-                height: 90,
+                height: 60,
                 width: double.infinity,
                 margin: EdgeInsets.all(10),
                 decoration: BoxDecoration(
-                  color: const Color.fromARGB(255, 243, 229, 33),
+                  color: Color(0xFFE5484D),
                   borderRadius: BorderRadius.circular(10),
                   boxShadow: [
                     BoxShadow(
@@ -74,11 +74,11 @@ void main() {
               ),
 
               Container(
-                height: 90,
+                height: 60,
                 width: double.infinity,
                 margin: EdgeInsets.all(10),
                 decoration: BoxDecoration(
-                  color: const Color.fromARGB(255, 243, 159, 33),
+                  color: Color(0xFF3949AB),
                   borderRadius: BorderRadius.circular(10),
                   boxShadow: [
                     BoxShadow(
@@ -93,7 +93,7 @@ void main() {
               ),
 
               Container(
-                height: 90,
+                height: 60,
                 width: double.infinity,
                 margin: EdgeInsets.all(10),
                 decoration: BoxDecoration(
@@ -111,7 +111,7 @@ void main() {
                 child: Center(child: Text("malayalam")),
               ),
               Container(
-                height: 90,
+                height: 60,
                 width: double.infinity,
                 margin: EdgeInsets.all(10),
                 decoration: BoxDecoration(
@@ -129,7 +129,7 @@ void main() {
                 child: Center(child: Text("telugu")),
               ),
               Container(
-                height: 90,
+                height: 60,
                 width: double.infinity,
                 margin: EdgeInsets.all(10),
                 decoration: BoxDecoration(
@@ -147,7 +147,25 @@ void main() {
                 child: Center(child: Text("hindi")),
               ),
               Container(
-                height: 90,
+                height: 60,
+                width: double.infinity,
+                margin: EdgeInsets.all(10),
+                decoration: BoxDecoration(
+                  color: Colors.blue,
+                  borderRadius: BorderRadius.circular(10),
+                  boxShadow: [
+                    BoxShadow(
+                      color: Colors.black26,
+                      blurRadius: 8,
+                      spreadRadius: 2,
+                      offset: Offset(3, 3),
+                    ),
+                  ],
+                ),
+                child: Center(child: Text("malayalam")),
+              ),
+              Container(
+                height: 60,
                 width: double.infinity,
                 margin: EdgeInsets.all(10),
                 decoration: BoxDecoration(
@@ -167,7 +185,19 @@ void main() {
             ],
           ),
         ),
+        bottomNavigationBar: Container(
+          height: 65,
+          color: Colors.blue,
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.spaceAround,
+            children: [
+              Icon(Icons.home, color: Colors.white, size: 30),
+              Icon(Icons.search, color: Colors.white, size: 30),
+              Icon(Icons.person, color: Colors.white, size: 30),
+            ],
+          ),
+        ),
       ),
-    
+    ),
   );
 }
